@@ -1,8 +1,16 @@
-# SSH (Secure Shell)
+# <img src="https://cdn.svgporn.com/logos/terminal.svg" alt="SSH logo" height="48" width="48" /> SSH
 
-SSH & Remote Administration
+## Table of Content
 
-#### Going to login with 3 different methods
+- [3 Logins](#3-logins)
+- [Files](#files)
+- [Bastion host](#bastion-host)
+
+SSH stand for **Secure Shell**, which is a remote administration tool.
+
+## 3 logins
+
+Going to login with 3 different methods
 
 - SSH with username & password
 - SSH with key
@@ -20,7 +28,7 @@ sudo systemctl enable ssh
 sudo systemctl start ssh
 ```
 
-#### File
+## Files
 
 ```text
 🏠 ~ Home directory
@@ -45,7 +53,9 @@ sudo systemctl start ssh
 ssh-copy-id user@domain
 ```
 
-### Bastion host (Jump Server)
+## Bastion host
+
+Also called **Jump Server**
 
 ```text
                                  Firewall
