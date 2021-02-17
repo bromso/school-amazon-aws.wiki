@@ -26,9 +26,9 @@
 - [SSH](cheat-sheet-ssh)
 - [Cloud Architecture](cheat-sheet-cloud-architecture)
 - [AWS](cheat-sheet-aws)
-- [EC2](cheat-sheet-ec2)
-- [Autoscaling Group](cheat-sheet-autoscaling-group)
-- [Load balancer](cheat-sheet-load-balancer)
+  - [EC2](cheat-sheet-ec2)
+  - [Autoscaling Group](cheat-sheet-autoscaling-group)
+  - [Load balancer](cheat-sheet-load-balancer)
 
 ### Q&A
 
