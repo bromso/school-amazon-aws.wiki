@@ -1,4 +1,4 @@
-# [AWS](https://aws.amazon.com/)
+# <img src="https://cdn.svgporn.com/logos/aws.svg" alt="bash logo" height="48" width="48" /> [AWS](https://aws.amazon.com/)
 
 - Founded 2006 by [Amazon](https://www.amazon.com/)
 - Know for being Cloud Computing or IT infrastructure in the cloud
@@ -65,11 +65,12 @@
 
 #### Libraries & SDKs
 
-- Java
-- PHP
-- Python
-- Ruby
-- .NET
+- <img src="https://cdn.svgporn.com/logos/java.svg" alt="AWS Java SDK" width="24" height="24" /> [Java](https://aws.amazon.com/sdk-for-java/)
+- <img src="https://cdn.svgporn.com/logos/php.svg" alt="AWS PHP SDK" width="24" height="24" /> [PHP](https://aws.amazon.com/sdk-for-php/)
+- <img src="https://cdn.svgporn.com/logos/python.svg" alt="AWS Python SDK" width="24" height="24" /> [Python](https://aws.amazon.com/sdk-for-python/)
+- <img src="https://cdn.svgporn.com/logos/ruby.svg" alt="AWS Ruby SDK" width="24" height="24" /> [Ruby](https://aws.amazon.com/sdk-for-ruby/)
+- <img src="https://cdn.svgporn.com/logos/dotnet.svg" alt="AWS .NET SDK" width="24" height="24" /> [.NET](https://aws.amazon.com/sdk-for-net/)
+- <img src="https://cdn.svgporn.com/logos/nodejs-icon.svg" alt="AWS Javascript SDK" width="24" height="24" /> [Javascript / NodeJS](https://aws.amazon.com/sdk-for-javascript/)
 
 ---
 
