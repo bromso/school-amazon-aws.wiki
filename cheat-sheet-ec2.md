@@ -1,6 +1,16 @@
-# EC2 - Elastic Compute Cloud
+# <img src="https://cdn.svgporn.com/logos/aws-ec2.svg" alt="EC2 logo" height="48" width="48" /> EC2
 
-## Comparison of the Server/Nodes Components
+EC2 stands for **Elastic Compute Cloud**
+
+## Table of Content
+
+- [Comparison](#comparison)
+- [Instance](#instance)
+- [Instance Types](#instance-types)
+
+## Comparison
+
+Comparison of the Server/Nodes Components
 
 | **General Virtual Server** | **AWS EC2 Server**          |
 | -------------------------- | --------------------------- |
