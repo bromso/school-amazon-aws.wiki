@@ -61,17 +61,17 @@ Always write a clear log message for your commits. One-line messages are fine fo
 $ git commit -m "feat: A brief summary of the commit"
 ```
 
-| Type                | Explanation                                                    | Semver (eg. 1.5.2) | Git Message Example                                    |
-| ------------------- | -------------------------------------------------------------- | ------------------ | ------------------------------------------------------ |
-| **fix**             | A bug fix                                                      | x.x.**1**          | **fix:** _update package.json_                         |
-| **feat**            | A new feature                                                  | x.**1**.x          | **feat:** _add new eslint to package.json_             |
-| **BREAKING CHANGE** | A major change                                                 | **1**.x.x          | **BREAKING CHANGE:** _upgrade to strapi 3 & gatsby 3_  |
-| **docs**            | Documentation improvements                                     |                    | **docs:** _update README.md_                           |
-| **style**           | Changes made white-space, formatting, missing semi-colons, etc |                    | **style:** _add styles in breadcrumb component_        |
-| **refactor**        | A code change that neither fixes a bug nor adds a feature      |                    | **refactor:** _fixed better intendation in index.html_ |
-| **perf**            | Performance improvements                                       |                    | **perf:** _add tree-shaking to webpack_                |
-| **test**            | Add missing tests                                              |                    | **test:** _add test to .travis.yml_                    |
-| **chore**           | Changes the build process                                      |                    | **chore:** _update .travis.yml & netlify.toml_         |
+| Type               | Explanation                                                    | Semver (eg. 1.5.2) | Git Message Example                                |
+| ------------------ | -------------------------------------------------------------- | ------------------ | -------------------------------------------------- |
+| `fix:`             | A bug fix                                                      | x.x.**1**          | `fix: update package.json`                         |
+| `feat:`            | A new feature                                                  | x.**1**.x          | `feat: add new eslint to package.json`             |
+| `BREAKING CHANGE:` | A major change                                                 | **1**.x.x          | `BREAKING CHANGE: upgrade to strapi 3 & gatsby 3`  |
+| `docs:`            | Documentation improvements                                     |                    | `docs: update README.md`                           |
+| `style:`           | Changes made white-space, formatting, missing semi-colons, etc |                    | `style: add styles in breadcrumb component`        |
+| `refactor:`        | A code change that neither fixes a bug nor adds a feature      |                    | `refactor: fixed better intendation in index.html` |
+| `perf:`            | Performance improvements                                       |                    | `perf: add tree-shaking to webpack`                |
+| `test:`            | Add missing tests                                              |                    | `test: add test to .travis.yml`                    |
+| `chore:`           | Changes the build process                                      |                    | `chore: update .travis.yml & netlify.toml`         |
 
 ## Commitizen
 
