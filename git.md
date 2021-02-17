@@ -34,7 +34,7 @@
 
 | Type             | Git Label                                                                                                                     | Explanation                                                    |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
-| bug              | ![bug label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/labels/labels/label-bug.svg)                    | A bug fix                                                      |
+| bug              | ![bug label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/labels/label-bug.svg)                           | A bug fix                                                      |
 | feature          | ![feature label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/labels/label-feature.svg)                   | A new feature                                                  |
 | documentation    | ![documentation label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/labels/label-documentation.svg)       | Documentation improvements                                     |
 | style            | ![style label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/labels/label-style.svg)                       | Changes made white-space, formatting, missing semi-colons, etc |
