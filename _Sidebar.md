@@ -19,7 +19,7 @@
 - [Commit](Git)
 - [Design Pattern](Design-Pattern)
 
-### [Cheat sheets](cheat-sheats)
+### [Cheat sheets](cheat-sheets)
 
 - [Linux](cheat-sheet-linux)
 - [Bash Commands](cheat-sheet-bash-commands)
