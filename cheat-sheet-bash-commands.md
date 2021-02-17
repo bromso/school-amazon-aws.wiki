@@ -1,4 +1,6 @@
-# Bash Commands
+# <img src="https://cdn.svgporn.com/logos/bash-icon.svg" alt="bash logo" height="48" width="48" /> Bash Commands
+
+You can find alot of the commands by [clicking here](https://en.wikipedia.org/wiki/Util-linux) or just scroll down to get a dense view of them.
 
 #### Basic
 
@@ -35,7 +37,7 @@
 | `mail -s 'subject' -c 'cc-address' -b 'bcc-address' 'to-address'` |                         | Command to send email                                                                      |
 | `mail -s "Subject" to-address < Filename`                         |                         | Command to send email with attachment                                                      |
 
-Sources:
+###### Sources:
 
 - [sudo](https://www.beyondtrust.com/blog/entry/unix-linux-privileged-management-should-you-sudo#:~:text=The%20Unix%20command%20su%2C%20stands,to%20have%20root%20privileges%20temporarily.)
 
@@ -58,10 +60,10 @@ drwxr-xr-x 2 user group 4096 sep 5 14:54 images
 ```
 
 ```text
-┏━━━━━┓┏━━━━━┓┏━━━━━┓                                  ┏━━━━━━┓
-┃User ┃┃Group┃┃World┃                                  ┃ Name ┃
-┗━━◉━━┛┗━━◉━━┛┗━━◉━━┛                                  ┗━━◉━━━┛
-   ┆      ┆      ┆                                        ┆
+┏━━━━━┓┏━━━━━┓┏━━━━━┓┏━━━━━┓┏━━━━━┓                ┏━━━━━━━━━━━┓
+┃User ┃┃Group┃┃World┃┃User ┃┃Group┃                ┃ File Name ┃
+┗━━◉━━┛┗━━◉━━┛┗━━◉━━┛┗━━◉━━┛┗━━◉━━┛                ┗━━━━━◉━━━━━┛
+   ┆      ┆      ┆      ┆      ┆                         ┆
   drw    xr-    xr-x 2 user group 4096 sep 5 14:54 fileOrFolderName
 ```
 
@@ -106,13 +108,45 @@ The above command equls: rwx rw- r-- = 764
 | `sudo adduser username --shell /bin/nologin` |                 | Create a User with a home directory but no login option  |
 | `su username`                                | Substitute User |                                                          |
 
-Sources:
+###### Sources:
 
 - [chmod](https://en.wikipedia.org/wiki/Chmod)
 - [chown](https://en.wikipedia.org/wiki/Chown)
 - [su](<https://en.wikipedia.org/wiki/Su_(Unix)>)
 
 #### Networking
+
+Depending what distribution of Linux you are running, you might have to install SSH Server, Ifconfig & Netstat.
+
+##### Install Net Tools, such as ifconfig & netstat
+
+###### apt-get:
+
+```bash
+sudo apt update -y && sudo apt install -y net-tools
+```
+
+###### yum:
+
+```bash
+sudo yum update -y && sudo yum install net-tools
+```
+
+##### Install SSH Server
+
+Install & checking that the server is up and running
+
+###### apt-get:
+
+```bash
+sudo apt update -y && sudo apt install -y openssh-server && sudo systemctl status ssh
+```
+
+###### yum:
+
+```bash
+sudo yum update -y && sudo yum install -y openssh-server && sudo systemctl status ssh
+```
 
 | Command                               | Explanation             | Description                                                 |
 | ------------------------------------- | ----------------------- | ----------------------------------------------------------- |
@@ -126,12 +160,26 @@ Sources:
 | `ifconfig`                            | Interface Configuration |                                                             |
 | `netstat`                             | Network Statistics      |                                                             |
 
-Sources:
+###### Sources:
 
 - [ifconfig](https://www.computerhope.com/unix/uifconfi.htm#:~:text=ifconfig%20stands%20for%20%22interface%20configuration,no%20arguments%2C%20like%20this%3A%20ifconfig)
 - [netstat](<https://geekflare.com/netstat/#:~:text=netstat%20(network%20statistics)%20is%20a,like%2C%20and%20Windows%20operating%20systems.>)
 
 #### Firewall
+
+Depending what distribution of Linux you are running, you might have to install a firewall, such as [**U**ncomplicated **F**ire**W**all](https://wiki.ubuntu.com/UncomplicatedFirewall), abbreviated to **UFW**.
+
+###### apt-get:
+
+```bash
+sudo apt update -y && sudo apt install -y ufw && sudo systemctl start ufw && sudo systemctl enable ufw
+```
+
+###### yum:
+
+```bash
+sudo yum update -y && sudo yum install -y ufw && sudo systemctl enable ufw
+```
 
 | Command                     | Explanation            | Description      |
 | --------------------------- | ---------------------- | ---------------- |
@@ -163,7 +211,7 @@ Sources:
 | `blkid`          |             |             |
 | `cat /etc/fstab` |             |             |
 
-Sources:
+###### Sources:
 
 - [top](<https://en.wikipedia.org/wiki/Top_(software)>)
 - [htop](https://en.wikipedia.org/wiki/Htop)
@@ -196,19 +244,19 @@ Sources:
 #### Basic Tools
 
 | Command | Explanation        | Description                                                               |
-| ------- | ------------------ | ------------------------------------------------------------------------- | ----------------- |
+| ------- | ------------------ | ------------------------------------------------------------------------- |
 | `tree`  | Tree               | Minimal visualization of the file & directory structure                   |
 | `mc`    | Midnight Commander | Semi Graphical User Interface to visualize the file & directory structure |
 | `cat`   | Concatenate        | Reads files sequentially, writing them to standard output                 |
-| `tail`  |                    | Used to display the tail end of a text file or piped data                 |
-| `less`  |                    | Used primarily when a user needs to search in a file                      |
-| `more`  |                    |                                                                           |
-| `grep`  |                    | A filter. Eg. `cat filename                                               | grep searchquery` |
-| `nano`  |                    | A text editor. Eg. `nano filename`                                        |
-| `vi`    |                    | A text editor. Eg. `vi filename`                                          |
-| `tee`   |                    |                                                                           |
+| `tail`  | Tail               | Used to display the tail end of a text file or piped data                 |
+| `less`  | Less               | Used primarily when a user needs to search in a file                      |
+| `more`  | More               |                                                                           |
+| `grep`  | Grep               | A filter. Eg. `cat filename | grep searchquery`                           |
+| `nano`  | Nano               | A text editor. Eg. `nano filename`                                        |
+| `vi`    | Vim                | A text editor. Eg. `vi filename`                                          |
+| `tee`   | Tee                |                                                                           |
 
-Sources:
+###### Sources:
 
 - [tail](<https://en.wikipedia.org/wiki/Tail_(Unix)>)
 - [tree](<https://en.wikipedia.org/wiki/Tree_(command)>)
