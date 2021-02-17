@@ -13,22 +13,22 @@ If this is the first time you are contributing to an Open-Source project we woul
 
 ## Issues and labels
 
-| Type             | Git Label                                                            | Explanation                                                    |
-| ---------------- | -------------------------------------------------------------------- | -------------------------------------------------------------- |
-| bug              | ![bug label](docs/img/label/label-bug.svg)                           | A bug fix                                                      |
-| feature          | ![feature label](docs/img/label/label-feature.svg)                   | A new feature                                                  |
-| documentation    | ![documentation label](docs/img/label/label-documentation.svg)       | Documentation improvements                                     |
-| style            | ![style label](docs/img/label/label-style.svg)                       | Changes made white-space, formatting, missing semi-colons, etc |
-| refactor         | ![refactor label](docs/img/label/label-refactor.svg)                 | A code change that neither fixes a bug nor adds a feature      |
-| performance      | ![performance label](docs/img/label/label-performance.svg)           | Performance improvements                                       |
-| test             | ![test label](docs/img/label/label-test.svg)                         | Add missing tests                                              |
-| chore            | ![chore label](docs/img/label/label-chore.svg)                       | Changes the build process                                      |
-| released         | ![released label](docs/img/label/label-released.svg)                 | Used by Semantic-Release-Bot                                   |
-| duplicate        | ![duplicate label](docs/img/label/label-duplicate.svg)               | This issue or pull request already exists                      |
-| wontfix          | ![won't fix label](docs/img/label/label-wontfix.svg)                 | This will not be worked on                                     |
-| helpwanted       | ![help wanted label](docs/img/label/label-help-wanted.svg)           | Extra attention is needed                                      |
-| question         | ![question label](docs/img/label/label-question.svg)                 | Further information is requested                               |
-| good first issue | ![good first issue label](docs/img/label/label-good-first-issue.svg) | Good for newcomers                                             |
+| Type             | Git Label                                                                                                              | Explanation                                                    |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| bug              | ![bug label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/labels/label-bug.svg)                    | A bug fix                                                      |
+| feature          | ![feature label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/label-feature.svg)                   | A new feature                                                  |
+| documentation    | ![documentation label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/label-documentation.svg)       | Documentation improvements                                     |
+| style            | ![style label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/label-style.svg)                       | Changes made white-space, formatting, missing semi-colons, etc |
+| refactor         | ![refactor label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/label-refactor.svg)                 | A code change that neither fixes a bug nor adds a feature      |
+| performance      | ![performance label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/label-performance.svg)           | Performance improvements                                       |
+| test             | ![test label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/label-test.svg)                         | Add missing tests                                              |
+| chore            | ![chore label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/label-chore.svg)                       | Changes the build process                                      |
+| released         | ![released label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/label-released.svg)                 | Used by Semantic-Release-Bot                                   |
+| duplicate        | ![duplicate label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/label-duplicate.svg)               | This issue or pull request already exists                      |
+| wontfix          | ![won't fix label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/label-wontfix.svg)                 | This will not be worked on                                     |
+| helpwanted       | ![help wanted label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/label-help-wanted.svg)           | Extra attention is needed                                      |
+| question         | ![question label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/label-question.svg)                 | Further information is requested                               |
+| good first issue | ![good first issue label](https://github.com/bromso/school-amazon-aws/blob/master/docs/img/label-good-first-issue.svg) | Good for newcomers                                             |
 
 ## Commit with Terminal commands
 
