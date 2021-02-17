@@ -18,7 +18,7 @@ AWS provides three different types:
 
 #### Vertical scalability to increase performance
 
-In traditional IT, the only real option was to scale vertically. Basically, upgrading the server with better CPU, more RAM & bigger hard drives.
+In traditional IT, the only real option was to scale vertically. Basically, upgrading the server or the entire physical tech park with better CPU, more RAM, bigger & faster hard drives.
 
 #### Horizontal scalability to increase performance
 
