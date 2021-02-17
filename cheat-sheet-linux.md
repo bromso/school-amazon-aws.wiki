@@ -14,13 +14,13 @@
 
 ## Creator
 
-- [Linux Torvald](https://github.com/torvalds)
+- <a href="https://github.com/torvalds"><img src="https://github.com/bromso/school-amazon-aws/blob/master/docs/img/linustorvalds.png" alt="GNU logo" height="24" width="24" /></a> [Linus "Linux" Torvald](https://github.com/torvalds)
 
 ## Inspiration
 
 The creator found inspiration from:
 
-- [GNU project](https://www.gnu.org/)
+- <a href="https://www.gnu.org/"><img src="https://cdn.svgporn.com/logos/gnu.svg" alt="GNU logo" height="24" width="24" /></a> [GNU project](https://www.gnu.org/)
 
 ## The Kernel
 
