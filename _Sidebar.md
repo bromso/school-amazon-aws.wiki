@@ -2,18 +2,18 @@
 
 - [Home](Home)
 
-### Assignments
+### [Assignments](assignments)
 
 - [Assignment #2](Assignment-2)
 
-### Getting Started
+### [Getting Started](getting-started)
 
 - [What is it](What-is-it)
 - [What's included](Whats-included)
 - [How it Works](How-it-Works)
 - [Installation](Installation)
 
-### Architecture
+### [Architecture](architecture)
 
 - [Git](Git)
 - [Commit](Git)
