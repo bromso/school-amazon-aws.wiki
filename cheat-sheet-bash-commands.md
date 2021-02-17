@@ -2,7 +2,20 @@
 
 You can find alot of the commands by [clicking here](https://en.wikipedia.org/wiki/Util-linux) or just scroll down to get a dense view of them.
 
-#### Basic
+## Table of Content
+
+- [Basic](#basic)
+- [File Permission](#file-permission)
+- [Environment Variables](#environment-variables)
+- [User Management](#user-management)
+- [Networking](#networking)
+- [Firewall](#firewall)
+- [Services & Libraries](#services-&-libraries)
+- [Inspect Physical Resources](#inspect-physical-resources)
+- [VI Editing](#vi-editing)
+- [Basic Tools](#basic-tools)
+
+## Basic
 
 | **Command**                                                       | **Explanation**         | **Description**                                                                            |
 | ----------------------------------------------------------------- | ----------------------- | ------------------------------------------------------------------------------------------ |
@@ -41,7 +54,9 @@ You can find alot of the commands by [clicking here](https://en.wikipedia.org/wi
 
 - [sudo](https://www.beyondtrust.com/blog/entry/unix-linux-privileged-management-should-you-sudo#:~:text=The%20Unix%20command%20su%2C%20stands,to%20have%20root%20privileges%20temporarily.)
 
-#### File Permission
+---
+
+## File Permission
 
 ```text
 ┏━━━━━━┓   ┏━━━━━━━┓   ┏━━━━━━━┓
@@ -81,7 +96,9 @@ The above command equls: rwx rw- r-- = 764
 | `x`     |             | execute permission                    |
 | `-=`    |             | no permission                         |
 
-#### Environment Variables
+---
+
+## Environment Variables
 
 | Command                         | Explanation | Description                             |
 | ------------------------------- | ----------- | --------------------------------------- |
@@ -91,7 +108,9 @@ The above command equls: rwx rw- r-- = 764
 | `Unset`                         |             | Remove a variable                       |
 | `export Variable=value`         |             | To set value of an environment variable |
 
-#### User Management
+---
+
+## User Management
 
 | Command                                      | Explanation     | Description                                              |
 | -------------------------------------------- | --------------- | -------------------------------------------------------- |
@@ -114,7 +133,9 @@ The above command equls: rwx rw- r-- = 764
 - [chown](https://en.wikipedia.org/wiki/Chown)
 - [su](<https://en.wikipedia.org/wiki/Su_(Unix)>)
 
-#### Networking
+---
+
+## Networking
 
 Depending what distribution of Linux you are running, you might have to install SSH Server, Ifconfig & Netstat.
 
@@ -165,7 +186,9 @@ sudo yum update -y && sudo yum install -y openssh-server && sudo systemctl statu
 - [ifconfig](https://www.computerhope.com/unix/uifconfi.htm#:~:text=ifconfig%20stands%20for%20%22interface%20configuration,no%20arguments%2C%20like%20this%3A%20ifconfig)
 - [netstat](<https://geekflare.com/netstat/#:~:text=netstat%20(network%20statistics)%20is%20a,like%2C%20and%20Windows%20operating%20systems.>)
 
-#### Firewall
+---
+
+## Firewall
 
 Depending what distribution of Linux you are running, you might have to install a firewall, such as [**U**ncomplicated **F**ire**W**all](https://wiki.ubuntu.com/UncomplicatedFirewall), abbreviated to **UFW**.
 
@@ -188,7 +211,13 @@ sudo yum update -y && sudo yum install -y ufw && sudo systemctl enable ufw
 | `sudo ufw deny http`        |                        |                  |
 | `sudo ufw delete deny http` |                        |                  |
 
-#### Services & Libraries
+###### Source:
+
+- [**U**ncomplicated **F**ire**W**all](https://wiki.ubuntu.com/UncomplicatedFirewall)
+
+---
+
+## Services & Libraries
 
 | Command                                    | Explanation                 | Description |
 | ------------------------------------------ | --------------------------- | ----------- |
@@ -200,7 +229,9 @@ sudo yum update -y && sudo yum install -y ufw && sudo systemctl enable ufw
 | `sudo apt remove tint`                     |                             |             |
 | `sudo apt purge tint`                      |                             |             |
 
-#### Inspect Physical Resources
+---
+
+## Inspect Physical Resources
 
 | Command          | Explanation | Description |
 | ---------------- | ----------- | ----------- |
@@ -216,7 +247,9 @@ sudo yum update -y && sudo yum install -y ufw && sudo systemctl enable ufw
 - [top](<https://en.wikipedia.org/wiki/Top_(software)>)
 - [htop](https://en.wikipedia.org/wiki/Htop)
 
-#### VI Editing
+---
+
+## VI Editing
 
 | Command | Description                                                                                   |
 | ------- | --------------------------------------------------------------------------------------------- |
@@ -241,7 +274,9 @@ sudo yum update -y && sudo yum install -y ufw && sudo systemctl enable ufw
 | `S`     | Substitute entire line & begin to insert at the beginning of the line                         |
 | `~`     | Change case of individual character                                                           |
 
-#### Basic Tools
+---
+
+## Basic Tools
 
 | Command | Explanation        | Description                                                               |
 | ------- | ------------------ | ------------------------------------------------------------------------- |
