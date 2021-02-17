@@ -16,7 +16,8 @@
 ### [Architecture](architecture)
 
 - [Git](Git)
-- [Commit](Git)
+- [Contributing](contributing)
+- [Changelog](https://github.com/bromso/school-amazon-aws/blob/master/CHANGELOG.md)
 - [Design Pattern](Design-Pattern)
 
 ### [Cheat sheets](cheat-sheets)
@@ -33,8 +34,3 @@
 ### Q&A
 
 - [FAQ](FAQ)
-
-### Commit & Contributing
-
-- [Changelog](https://github.com/bromso/school-amazon-aws/blob/master/CHANGELOG.md)
-- [Contributing](contributing)
