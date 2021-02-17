@@ -9,9 +9,9 @@
 ## [Getting Started](getting-started)
 
 - [What is it](What-is-it)
+- [Installation](Installation)
 - [What's included](Whats-included)
 - [How it Works](How-it-Works)
-- [Installation](Installation)
 
 ## [Architecture](architecture)
 
