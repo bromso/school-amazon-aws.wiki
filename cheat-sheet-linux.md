@@ -1,18 +1,40 @@
-# Linux
+# <img src="https://cdn.svgporn.com/logos/linux-tux.svg" alt="Linux logo" height="48" width="48" /> [Linux](https://github.com/torvalds/linux)
 
-### Creator of the Linux core
+## Table of Content
+
+- [Creator](#creator)
+- [Inspiration](#inspiration)
+- [Kernel](#kernel)
+- [Architecture](#architecture)
+- [Distributions](#distributions)
+- [Examples](#examples)
+- [Desktops Environments](#desktops-environments)
+- [File Structure](#file-structure)
+- [Directories](#directories)
+
+## Creator
 
 - [Linux Torvald](https://github.com/torvalds)
 
-### Creator found inspiration from
+## Inspiration
+
+The creator found inspiration from:
 
 - [GNU project](https://www.gnu.org/)
 
-### Architecture of Linux
+## The Kernel
 
-### Choosing a Distribution
+- [Github Repository](https://github.com/torvalds/linux)
 
-There is several different
+## Architecture
+
+This is a very simplied visualization of how the architecture behind Linux is structured.
+
+![Linux Architecture]()
+
+## Distributions
+
+There is several different distributions of Linux and it can be hard to choose between them.
 
 Before choosing, you need to:
 
@@ -24,7 +46,7 @@ Before choosing, you need to:
 
 Because the core & terminal usually are separated from the GUI for Desktop in Linux, you can install only the core without the GUI elements to get a cleaner, more minimal & lightweight installation and if needed, install the GUI at a later stage if you so choose to.
 
-#### Example of Linux Distributions
+### Examples
 
 | Avatar                                                                                                                                                                        | Name                                | Family | Popularity\*\* |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- | ------ | -------------- |
@@ -45,9 +67,13 @@ Because the core & terminal usually are separated from the GUI for Desktop in Li
 | <a href="https://zorinos.com/"><img src="https://cdn.svgporn.com/logos/zorin-os.svg" alt="Zorin OS logo" height="42" width="42" /></a>                                        | [Zorin OS](https://zorinos.com/)    |        | 8              |
 | <a href="https://www.deepin.org/"><img src="https://github.com/bromso/school-amazon-aws/blob/master/docs/img/tech/deepin.svg" alt="Deepin logo" height="42" width="42" /></a> | [Deepin](https://www.deepin.org/)   |        | 10             |
 
-\*\* Source: 2021-02-03, [Distrowatch](https://distrowatch.com/)
+###### \*\* Source:
 
-#### Example of Linux Desktops Environments used in the Distributions mentioned above
+2021-02-03, [Distrowatch](https://distrowatch.com/)
+
+### Desktops Environments
+
+Here are some examples of Linux Desktops Environments used in the Distributions mentioned above
 
 | Avatar                                                                                                                                                                      | Name                              | Category |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- | -------- |
@@ -56,7 +82,7 @@ Because the core & terminal usually are separated from the GUI for Desktop in Li
 | <a href="https://mate-desktop.org/"><img src="https://github.com/bromso/school-amazon-aws/blob/master/docs/img/tech/mate.svg" alt="Mate logo" height="42" width="42" /></a> | [Mate](https://mate-desktop.org/) |          |
 | <a href="https://www.xfce.org/"><img src="https://github.com/bromso/school-amazon-aws/blob/master/docs/img/tech/xfce.svg" alt="XFCE logo" height="42" width="42" /></a>     | [XFCE](https://www.xfce.org/)     |          |
 
-### Linux File Structure
+## File Structure
 
 ```text
 🗄️ /
@@ -89,7 +115,7 @@ Because the core & terminal usually are separated from the GUI for Desktop in Li
 
 Configuration Directories
 
-#### Directories
+## Directories
 
 | Abbreviation | Explanation                       | Description                                                                                              | Type of Directory |
 | ------------ | --------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------- |
