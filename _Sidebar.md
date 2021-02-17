@@ -17,6 +17,16 @@
 - [Commit](Git)
 - [Design Pattern](Design-Pattern)
 
+### Cheat sheets
+- [Linux](linux)
+- [Bash Commands](bash-commands)
+- [SSH](ssh)
+- [Cloud Architecture](cloud-architecture)
+- [AWS](aws)
+- [EC2](ec2)
+- [Autoscaling Group](autoscaling-group)
+- [Load balancer](load-balancer)
+
 ### Q&A
 - [FAQ](FAQ)
 
