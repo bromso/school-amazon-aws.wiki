@@ -1,12 +1,24 @@
 # <img src="https://cdn.svgporn.com/logos/aws.svg" alt="bash logo" height="48" width="48" /> [AWS](https://aws.amazon.com/)
 
+## Table of Content
+
+- [What is it?](#what-is-it)
+- [The Pros](#the-pros)
+- [AWS Global Infrastructure](#aws-global-infrastructure)
+- [Interact with AWS](#interact-with-aws)
+- [Resources](#resources)
+
+## What is it
+
 - Founded 2006 by [Amazon](https://www.amazon.com/)
 - Know for being Cloud Computing or IT infrastructure in the cloud
 - Low cost depending on the users needs
 - Can spin up thousands of servers within minutes
 - Reliable, Scalability & Cheap
 
-## Pros with IT infrastructure Cloud providers such as Amazon
+## The Pros
+
+Pros with IT infrastructure Cloud providers such as Amazon
 
 - Move CAPEX (Capital Expenses) to OPEX (Operational Expenses)
 - Global network
@@ -103,7 +115,7 @@
 
 ---
 
-### AWS Globabl Infrastructure
+### AWS Globab Infrastructure
 
 - [Availability Zones](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html)
 - [Regions](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html)
@@ -111,7 +123,9 @@
 
 ---
 
-## How do you interact with your AWS Cloud Infrastructure?
+## Interact with AWS
+
+How do you interact with your AWS Cloud Infrastructure?
 
 - [AWS Console](https://aws.amazon.com/console/)
 - [AWS CLI (Command Line Interface)](https://aws.amazon.com/cli/)
