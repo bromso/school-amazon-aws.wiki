@@ -4,7 +4,12 @@
 
 ## [Assignments](assignments)
 
-- [Assignment #2](Assignment-2)
+### Linux
+
+- [Assignment #0](https://github.com/bromso/school-amazon-aws/tree/master/assignments/linux0)
+- [Assignment #1](https://github.com/bromso/school-amazon-aws/tree/master/assignments/linux1)
+- [Assignment #2](https://github.com/bromso/school-amazon-aws/tree/master/assignments/linux2)
+- [Assignment #3](https://github.com/bromso/school-amazon-aws/tree/master/assignments/linux3)
 
 ## [Getting Started](getting-started)
 
