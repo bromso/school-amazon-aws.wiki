@@ -37,4 +37,4 @@
 ### Commit & Contributing
 
 - [Changelog](https://github.com/bromso/school-amazon-aws/blob/master/CHANGELOG.md)
-- [Contributing](https://github.com/bromso/school-amazon-aws/blob/master/CONTRIBUTING.md)
+- [Contributing](contributing)
